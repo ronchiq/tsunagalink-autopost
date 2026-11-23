@@ -35,6 +35,10 @@
     {
       "date": "2026-11-19",
       "type": "countdown"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "menu"
     }
   ],
   "queue": []
