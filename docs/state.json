@@ -43,6 +43,10 @@
     {
       "date": "2026-11-26",
       "type": "recruit_therapist"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "hours"
     }
   ],
   "queue": []
