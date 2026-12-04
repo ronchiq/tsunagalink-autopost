@@ -47,6 +47,10 @@
     {
       "date": "2026-11-30",
       "type": "hours"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "kids_visible"
     }
   ],
   "queue": []
