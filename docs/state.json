@@ -59,6 +59,10 @@
     {
       "date": "2026-12-10",
       "type": "kids_points"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "kids_safety"
     }
   ],
   "queue": []
