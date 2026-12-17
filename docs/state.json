@@ -63,6 +63,10 @@
     {
       "date": "2026-12-14",
       "type": "kids_safety"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "kids_faq"
     }
   ],
   "queue": []
