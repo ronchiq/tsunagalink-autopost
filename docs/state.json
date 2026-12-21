@@ -67,6 +67,10 @@
     {
       "date": "2026-12-17",
       "type": "kids_faq"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "countdown"
     }
   ],
   "queue": []
