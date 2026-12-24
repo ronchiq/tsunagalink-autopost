@@ -71,6 +71,10 @@
     {
       "date": "2026-12-21",
       "type": "countdown"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "voices"
     }
   ],
   "queue": []
