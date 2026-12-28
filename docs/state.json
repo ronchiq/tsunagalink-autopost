@@ -75,6 +75,10 @@
     {
       "date": "2026-12-24",
       "type": "voices"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "hours"
     }
   ],
   "queue": []
