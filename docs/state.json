@@ -79,6 +79,10 @@
     {
       "date": "2026-12-28",
       "type": "hours"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "tshirt"
     }
   ],
   "queue": []
